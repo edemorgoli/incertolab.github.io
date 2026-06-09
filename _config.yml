@@ -1,0 +1,25 @@
+title: Incertolab
+description: "For entrepreneurs who build in the real world — where distributions are fat-tailed, advice is survivor-biased, and uncertainty is the operating condition."
+url: "https://incertolab.github.io"
+baseurl: ""
+
+author:
+  name: Incertolab
+
+permalink: /:year/:month/:day/:title/
+
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+sass:
+  style: compressed

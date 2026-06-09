@@ -1,0 +1,36 @@
+---
+layout: default
+title: Essays
+permalink: /essays/
+---
+
+<div class="archive-header">
+  <div class="container--narrow">
+    <span class="label" style="display:block; margin-bottom: 16px;">All essays</span>
+    <h1 class="archive-header__title">The archive</h1>
+  </div>
+</div>
+
+<div class="archive-list">
+  <div class="container--narrow">
+    {% if site.posts.size > 0 %}
+      {% for post in site.posts %}
+      <article class="archive-item">
+        <div>
+          <div class="archive-item__tag">
+            <span class="label">{{ post.category | default: "Essay" }}</span>
+          </div>
+          <h2 class="archive-item__title">
+            <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          </h2>
+        </div>
+        <time class="archive-item__date" datetime="{{ post.date | date_to_xmlschema }}">
+          {{ post.date | date: "%b %Y" }}
+        </time>
+      </article>
+      {% endfor %}
+    {% else %}
+      <p style="padding: 48px 0; color: var(--ash-dark); font-style: italic;">Essays are being written. Subscribe to be notified when the first one is published.</p>
+    {% endif %}
+  </div>
+</div>

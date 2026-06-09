@@ -1,0 +1,167 @@
+---
+layout: default
+title: "For entrepreneurs who build in the real world"
+---
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <span class="hero__tilde" aria-hidden="true">~</span>
+    <h1 class="hero__heading">Most startup advice comes from survivors.<br>That's the problem.</h1>
+    <p class="hero__sub">Incertolab is for entrepreneurs who build in the real world — where distributions are fat-tailed, advice is survivor-biased, and uncertainty is the operating condition, not a problem to solve.</p>
+    <div class="hero__actions">
+      <a href="#subscribe" class="btn btn--primary">Get the essays</a>
+      <a href="/essays/" class="btn btn--ghost">Browse the archive</a>
+    </div>
+  </div>
+</section>
+
+<!-- THESIS -->
+<section class="thesis" aria-label="Core thesis">
+  <div class="container--narrow">
+    <div class="thesis__inner">
+      <p class="thesis__quote">"Uncertainty is not the enemy of good strategy. It is the condition that makes strategy necessary."</p>
+      <span class="thesis__attr">Incertolab &middot; Core thesis</span>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIENCE -->
+<section class="audience">
+  <div class="container">
+    <div class="audience__label">
+      <span class="label">Who this is for</span>
+    </div>
+    <div class="audience__grid">
+
+      <div class="audience__card">
+        <div class="audience__number" aria-hidden="true">01</div>
+        <h2 class="audience__title">Startup founders</h2>
+        <p class="audience__body">You're operating under genuine uncertainty. You need frameworks that work when the data is thin, the market is ambiguous, and the advice you're getting was written by people who already won.</p>
+      </div>
+
+      <div class="audience__card">
+        <div class="audience__number" aria-hidden="true">02</div>
+        <h2 class="audience__title">Business school students</h2>
+        <p class="audience__body">The case studies are curated. The sample is biased. Incertolab gives you the intellectual tools to read the curriculum critically — and build ventures the curriculum doesn't teach.</p>
+      </div>
+
+      <div class="audience__card">
+        <div class="audience__number" aria-hidden="true">03</div>
+        <h2 class="audience__title">Corporate intrapreneurs</h2>
+        <p class="audience__body">You're building inside a system optimized for the wrong thing. The essays here are about navigating that constraint without losing the intellectual honesty that makes innovation possible.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ESSAYS -->
+<section class="essays">
+  <div class="container">
+    <div class="essays__header">
+      <h2 class="essays__title">Recent essays</h2>
+      <a href="/essays/" class="essays__all">View all &rarr;</a>
+    </div>
+
+    {% if site.posts.size > 0 %}
+    <div class="essays__grid">
+      {% for post in site.posts limit:4 %}
+      <article class="essay-card">
+        <div class="essay-card__meta">
+          <span class="essay-card__tag">{{ post.category | default: "Essay" }}</span>
+          <span class="essay-card__read">{{ post.read_time | default: "5" }} min read</span>
+        </div>
+        <h3 class="essay-card__title">
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </h3>
+        <p class="essay-card__excerpt">{{ post.excerpt | strip_html | truncate: 140 }}</p>
+        <div class="essay-card__footer">
+          <span class="essay-card__date">{{ post.date | date: "%b %-d, %Y" }}</span>
+          <a href="{{ post.url | relative_url }}" class="essay-card__link">Read &rarr;</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="essays__grid">
+
+      <article class="essay-card">
+        <div class="essay-card__meta">
+          <span class="essay-card__tag">Strategy</span>
+          <span class="essay-card__read">8 min read</span>
+        </div>
+        <h3 class="essay-card__title">The survival bias killing your strategy</h3>
+        <p class="essay-card__excerpt">Most startup advice comes from winners. What the survivors never tell you about the paths they didn't take — and why that gap is destroying your decision-making.</p>
+        <div class="essay-card__footer">
+          <span class="essay-card__date">Coming soon</span>
+          <span class="essay-card__link" style="color: var(--ash-dark);">Draft</span>
+        </div>
+      </article>
+
+      <article class="essay-card">
+        <div class="essay-card__meta">
+          <span class="essay-card__tag">Risk</span>
+          <span class="essay-card__read">6 min read</span>
+        </div>
+        <h3 class="essay-card__title">Why your pivot framework is a rounding error</h3>
+        <p class="essay-card__excerpt">The standard pivot decision tree assumes you have reliable signal. In most early-stage contexts, you don't. Here's what a decision process looks like when you take that seriously.</p>
+        <div class="essay-card__footer">
+          <span class="essay-card__date">Coming soon</span>
+          <span class="essay-card__link" style="color: var(--ash-dark);">Draft</span>
+        </div>
+      </article>
+
+      <article class="essay-card">
+        <div class="essay-card__meta">
+          <span class="essay-card__tag">Founders</span>
+          <span class="essay-card__read">10 min read</span>
+        </div>
+        <h3 class="essay-card__title">Antifragility is not resilience — and the difference matters</h3>
+        <p class="essay-card__excerpt">Resilience means you survive the shock and return to baseline. Antifragility means the shock makes you stronger. Most founders are building resilient companies when they should be building antifragile ones.</p>
+        <div class="essay-card__footer">
+          <span class="essay-card__date">Coming soon</span>
+          <span class="essay-card__link" style="color: var(--ash-dark);">Draft</span>
+        </div>
+      </article>
+
+      <article class="essay-card">
+        <div class="essay-card__meta">
+          <span class="essay-card__tag">Decision-making</span>
+          <span class="essay-card__read">7 min read</span>
+        </div>
+        <h3 class="essay-card__title">The map is not the territory, and your model is not the market</h3>
+        <p class="essay-card__excerpt">Every business model is a theory. Most theories are wrong in ways that only become visible after you've committed. This is not a reason for paralysis — it's a reason for epistemic humility about the plan.</p>
+        <div class="essay-card__footer">
+          <span class="essay-card__date">Coming soon</span>
+          <span class="essay-card__link" style="color: var(--ash-dark);">Draft</span>
+        </div>
+      </article>
+
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<!-- SUBSCRIBE -->
+<section class="subscribe" id="subscribe">
+  <div class="container--narrow">
+    <div class="subscribe__label">
+      <span class="label">Stay in the lab</span>
+    </div>
+    <h2 class="subscribe__heading">One essay, when it's ready. No cadence. No newsletter theatre.</h2>
+    <p class="subscribe__sub">Essays go out when an argument is complete — not on a schedule. Most readers say it's the only list they don't want to leave.</p>
+    <form class="subscribe__form" action="https://buttondown.email/incertolab" method="post" target="_blank" aria-label="Subscribe to Incertolab">
+      <input
+        class="subscribe__input"
+        type="email"
+        name="email"
+        placeholder="your@email.com"
+        required
+        aria-label="Email address"
+      >
+      <button type="submit" class="btn btn--primary">Subscribe</button>
+    </form>
+    <p class="subscribe__note">No spam. Unsubscribe any time.</p>
+  </div>
+</section>
